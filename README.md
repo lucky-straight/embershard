@@ -2,13 +2,13 @@
 
 # Embershard
 
-[![Latest release](https://img.shields.io/github/v/release/tictacguy/Embershard?label=latest%20release)](https://github.com/tictacguy/Embershard/releases/latest)
-[![License: AGPL-3.0](https://img.shields.io/github/license/tictacguy/Embershard)](LICENSE)
+[![Latest release](https://img.shields.io/github/v/release/lucky-straight/embershard?label=latest%20release)](https://github.com/lucky-straight/embershard/releases/latest)
+[![License: AGPL-3.0](https://img.shields.io/github/license/lucky-straight/embershard)](LICENSE)
 
 > [!NOTE]
 > **Requirements:** a Mac with Apple Silicon running macOS 14 (Sonoma) or newer.
 
-### [⬇️ Download the latest .dmg](https://github.com/tictacguy/Embershard/releases/latest)
+### [⬇️ Download the latest .dmg](https://github.com/lucky-straight/embershard/releases/latest)
 
 Grab the `.dmg` from the latest release and drag Embershard into Applications. No
 clone, no toolchain. The first time you open it, macOS will block it: go to
